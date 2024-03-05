@@ -1,1 +1,1 @@
-Welcome to the GalTransl wiki!
+wiki逐步补全中
