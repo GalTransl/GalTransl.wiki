@@ -2,7 +2,7 @@
 
 2. 将sampleProject下的config.inc.yaml改名为config.yaml，使用文本编辑器打开config.yaml
 
-3. 将插件设置下的`filePlugin: file_galtransl_json`改为`filePlugin: file_subtitle_srt`
+3. 将插件设置下的`filePlugin: file_galtransl_json`改为`filePlugin: file_subtitle_srt_lrc_vtt`
 
 4. 选择一个希望使用的翻译后端，填写对应的token和endpoint
 
