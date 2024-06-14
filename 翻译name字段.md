@@ -1,3 +1,17 @@
-1. 使用v5.2.0及以上版本的GalTransl时，载入项目后选择dump-name，会在项目目录导出'人名替换表.csv'
-2. 在‘人名替换表.csv’里填入中文名（建议使用emeditor编辑）
-3. 项目目录内有'人名替换表.csv'时，GalTransl会自动把结果文件（gt_output或json_cn）内文件的name字段自动按表格进行统一替换，避免大模型翻译导致的不统一
+* 需要使用v5.2.0及以上版本的GalTransl   
+1. 打开GalTransl，载入项目
+2. 选择dump-name（倒数第二行）
+3. 运行结束后会在项目目录导出'人名替换表.csv' 。其中'JP_Name'列为日文人名   
+4. 在‘人名替换表.csv’中的'CN_Name'列填入中文名（要使用emeditor编辑，office会转成gbk编码）   
+
+done. 项目目录内有'人名替换表.csv'时，   
+GalTransl会自动把结果文件（gt_output或json_cn）内文件的name字段按表格进行统一替换，避免大模型翻译导致的不统一  
+---
+* 使用GPT翻译JP_Name到CN_Name的prompt（建议使用gpt4o）
+```
+将下面的人名从日文翻译到中文，每行一个。
+直接输出中文，使用markdown格式：
+
+{日文名列表}
+
+```
