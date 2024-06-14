@@ -5,7 +5,8 @@
 4. 在‘人名替换表.csv’中的'CN_Name'列填入中文名（要使用emeditor编辑，office会转成gbk编码）   
 
 done. 项目目录内有'人名替换表.csv'时，   
-GalTransl会自动把结果文件（gt_output或json_cn）内文件的name字段按表格进行统一替换，避免大模型翻译导致的不统一  
+GalTransl会自动把结果文件（gt_output或json_cn）内文件的name字段按表格进行统一替换，避免大模型翻译导致的不统一
+   
 ---
 * 使用GPT翻译JP_Name到CN_Name的prompt（建议使用gpt4o）
 ```
