@@ -18,4 +18,4 @@ backendSpecific:
 &ensp;&ensp;&ensp;&ensp;一般推荐使用第三方api转发项目，因为官方api对速率限制严重：   
 * [GPT-API-free](https://github.com/chatanywhere/GPT_API_free)，这是一个openai api的第三方代理，提供每小时60次请求的**免费API**。   
 * [GPT水龙头](https://faucet.openkey.cloud/)，每24小时可领取一个 $1.00 令牌用于开发测试 AI 产品   
-* 一些收费api转发项目，例如：[Keya api](https://api.keya.pw/register?aff=l4Y6)、[ai-zc](http://gpt.ai-zc.com/register?aff=vLP7)等，有很多，一般比官方定价便宜。**本项目不担保其他第三方转发的稳定性，建议充多少用多少**   
+* 一些收费api转发项目，例如：[MAX-API](https://api.7xnn.cn/register?aff=WF6H)、[happy api](https://ngedlktfticp.cloud.sealos.io/register?aff=ldwV)等等，以上只是举例，更多中转可以谷歌，本项目不担保它们的稳定性及可用性。   
