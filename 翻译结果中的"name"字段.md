@@ -6,7 +6,7 @@
 ![image](https://github.com/xd2333/GalTransl/assets/99069487/c7e56693-a2b7-4ad4-850c-edb52a59f3c3)
 
 
-done. 项目目录内有'人名替换表.csv'时，   
+可以了。项目目录内有'人名替换表.csv'时，   
 GalTransl会自动把结果文件（gt_output或json_cn）内文件的name字段按表格进行统一替换，避免大模型翻译导致的不统一
    
 ---
