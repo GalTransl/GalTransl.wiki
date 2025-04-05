@@ -3,7 +3,7 @@
 2. 选择dump-name（倒数第二行）
 ![image](https://github.com/user-attachments/assets/92401e19-7ea7-42ab-8b04-58b5b71f4127)
 
-3. 运行结束后会在项目目录导出'人名替换表.csv' 。其中'JP_Name'列为日文人名   
+3. 运行结束后会在项目目录导出'人名替换表.csv' 。其中'JP_Name'列为所有的日文name，count为出现次数   
 4. 使用emeditor编辑（office会转成gbk编码导致错误），在‘人名替换表.csv’中的'CN_Name'列填入中文名   
 ![image](https://github.com/xd2333/GalTransl/assets/99069487/c7e56693-a2b7-4ad4-850c-edb52a59f3c3)
 
