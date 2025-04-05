@@ -12,8 +12,7 @@ GalTransl会自动把结果文件（gt_output或json_cn）内文件的name字段
 ---
 * 使用GPT翻译JP_Name到CN_Name的prompt（建议使用gpt4o）
 ```
-将下面的人名从日文翻译到中文，每行一个。
-直接输出中文，使用markdown格式：
+将下面的人名从日文翻译到中文，直接输出中文，每行一个放到code box中：
 
 {日文名列表}
 
